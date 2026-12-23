@@ -21,3 +21,27 @@ Import the repository into Vercel. Choose Other as framework preset and leave bu
 
 ## PWA test
 Deploy to HTTPS, open once in Chrome, wait for the service worker to install, then use the browser menu to install the app. Open once online before testing offline.
+
+
+## Brand assets added
+- `icons/trcp-emblem.svg` scalable emblem used in the site identity.
+- `icons/trcp-horizontal.svg` horizontal logo lockup.
+- `icons/favicon.svg` browser favicon.
+- `icons/icon-192.png`, `icon-512.png`, `icon-512-maskable.png` PWA icons.
+- `icons/apple-touch-icon.png` iOS home-screen icon.
+- `icons/splash-screen.svg` and `splash-screen.png` branded launch artwork. The website also displays a brief in-page splash screen on load.
+- `icons/logo-concept-original.png` original generated concept image.
+
+The SVG assets are a clean, simplified vector interpretation of the approved generated crest concept. Review the logo artwork before public launch, especially small text and brand reproduction. The browser/OS native PWA splash screen is partly controlled by the platform. The in-page splash screen is included for a consistent branded opening.
+
+
+## Brand assets added
+- `icons/trcp-emblem.svg` scalable emblem used in the site identity.
+- `icons/trcp-horizontal.svg` horizontal logo lockup.
+- `icons/favicon.svg` browser favicon.
+- `icons/icon-192.png`, `icon-512.png`, `icon-512-maskable.png` PWA icons.
+- `icons/apple-touch-icon.png` iOS home-screen icon.
+- `icons/splash-screen.svg` and `splash-screen.png` branded launch artwork. The website also displays a brief in-page splash screen on load.
+- `icons/logo-concept-original.png` original generated concept image.
+
+The SVG assets are a clean, simplified vector interpretation of the approved generated crest concept. Review the logo artwork before public launch, especially small text and brand reproduction. The browser/OS native PWA splash screen is partly controlled by the platform. The in-page splash screen is included for a consistent branded opening.
