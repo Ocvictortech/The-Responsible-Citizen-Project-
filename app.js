@@ -74,16 +74,6 @@ let ex=document.getElementById('exportDemo');if(ex)ex.addEventListener('click',(
 }
 document.getElementById('menuToggle').addEventListener('click',()=>{let nav=document.getElementById('mainNav');let open=nav.classList.toggle('open');document.getElementById('menuToggle').setAttribute('aria-expanded',String(open));document.getElementById('menuToggle').setAttribute('aria-label',open?'Close navigation':'Open navigation')});
 document.querySelectorAll('.dropdown-trigger').forEach(b=>b.addEventListener('click',()=>{let g=b.closest('.nav-group');let open=g.classList.toggle('open');b.setAttribute('aria-expanded',String(open));document.querySelectorAll('.nav-group').forEach(x=>{if(x!==g){x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')}})}));
-// Reliable in-app navigation, including repeated taps on the current route.
-document.addEventListener('click',event=>{
-  const link=event.target.closest('a[href^="#/"]');
-  if(!link)return;
-  const target=link.getAttribute('href');
-  if(!target)return;
-  event.preventDefault();
-  if(location.hash===target){render();return;}
-  location.hash=target;
-});
 window.addEventListener('hashchange',render);window.addEventListener('scroll',()=>{document.getElementById('backTop')?.classList.toggle('visible',scrollY>500)});render();
 
 // Progressive Web App installation and offline support.

@@ -1,4 +1,4 @@
-const CACHE = 'trcp-brand-v6';
+const CACHE = 'trcp-brand-v7';
 const APP_SHELL = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './offline.html', './favicon.svg', './trcp-emblem.svg', './trcp-horizontal.svg',
